@@ -1,7 +1,14 @@
 <!-- VISHWAS.EXE UNIFIED THEME START -->
 <p align="center"><a href="https://karma-ops-monitor.vercel.app"><img src="https://raw.githubusercontent.com/vishwasaithalz/vishwasaithalz/main/assets/brand/vishwas-exe-ops-monitor.svg" width="100%" alt="VISHWAS.EXE uniform retro GitHub interface for Ops Monitor, created by Vishwas Aithal" /></a></p>
 <p align="center"><strong>VISHWAS.EXE / Ops Monitor</strong><br/>Public metadata, monitoring design and engineering operations<br/><sub>Designed and built by <strong>Vishwas Aithal</strong> · Same computer universe, its own personality</sub></p>
-<p align="center"><a href="#mission-control"><strong>🛰️ MISSION CONTROL</strong></a> &nbsp;·&nbsp; <a href="#safe-operating-rules"><strong>🔐 SAFE OPERATING RULES</strong></a> &nbsp;·&nbsp; <a href="https://karma-ops-monitor.vercel.app"><strong>🌐 OPEN THE MONITOR</strong></a></p>
+<p align="center">
+  <a href="https://vishwasaithalz.github.io/vishwasaithalz/"><strong>💾 BOOT MANAGER</strong></a> &nbsp;·&nbsp;
+  <a href="https://vishwasaithalz.github.io/vishwasaithalz/overload/"><strong>🖥️ OVERLOAD OS</strong></a> &nbsp;·&nbsp;
+  <a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/"><strong>🎮 ARCADE</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/vishwasaithalz?tab=repositories"><strong>📁 ALL PROJECTS</strong></a> &nbsp;·&nbsp;
+  <a href="https://vishwasaithal.ai.studio/"><strong>🌐 PORTFOLIO</strong></a>
+</p>
+<!-- VISHWAS.EXE UNIFIED THEME END -->
 
 <details>
 <summary><strong>🎞 Open legacy project visuals and original navigation</strong></summary>
@@ -74,3 +81,21 @@ A starter for **verified** GitHub CI signals, planned Vercel deployment checks, 
 ---
 
 <div align="center"><sub>Built for evidence, not vanity metrics. · Vishwas Aithal SYSTEMS</sub></div>
+
+
+<p align="center"><img src="assets/karma-signal.svg" width="100%" alt="Animated Vishwas Aithal-Ops-Monitor signal" /></p>
+<details><summary><strong>Visual gallery and interactive Vishwas Aithal homepage</strong></summary>
+<p><a href="https://karma-ops-monitor.vercel.app">Open the interactive project gallery with original user-controlled sound</a>.</p>
+</details>
+
+
+<!-- KARMA AVATAR GALLERY -->
+<p align="center"><img src="assets/karma-avatar.svg" width="112" alt="Original illustrated Vishwas Aithal Ops avatar" /></p>
+<p align="center"><a href="https://karma-ops-monitor.vercel.app/#gallery">Explore the animated project gallery</a></p>
+
+
+### Original motion gallery
+
+![Vishwas Aithal Ops Monitor original animated project signal](assets/karma-motion.gif)
+
+[Download this project's GIF](assets/karma-motion.gif) · [View the animated SVG](assets/karma-signal.svg)
