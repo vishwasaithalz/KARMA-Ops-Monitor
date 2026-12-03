@@ -57,7 +57,7 @@ def check(name, url):
             payload = response.read(500000).decode("utf-8", "replace")
         parser = Metadata()
         parser.feed(payload)
-        row["title"] = re.sub(r"\\s+", " ", parser.title).strip()[:160]
+        row["title"] = re.sub(r"\s+", " ", parser.title).strip()[:160]
         row["description_present"] = bool(parser.description.strip())
         row["ok"] = row["status"] == 200 and bool(row["title"]) and row["content_type"] == "text/html"
         if not row["ok"]:
@@ -70,7 +70,7 @@ def main():
     rows = [check(name, url) for name, url in TARGETS.items()]
     result = {"checked_at_utc": datetime.now(timezone.utc).isoformat(), "sites": rows}
     path = Path("site-health-report.json")
-    path.write_text(json.dumps(result, indent=2) + "\\n", encoding="utf-8")
+    path.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     for row in rows:
         print(("PASS" if row["ok"] else "FAIL") + f": {row['name']} ({row.get('status', 'no response')})")
         if not row["ok"]:
