@@ -6,7 +6,7 @@ from pathlib import Path
 
 ALLOWED_REPOS = {
     'LogSentry', 'recon-lite', 'AI-Automation-Lab', 'CyberPlayground',
-    'YYYH', 'flagship-api', 'nextjs-boilerplate', 'vishwasaithalz',
+    'YYYH', 'flagship-api', 'KARMA-Ops-Monitor', 'vishwasaithalz',
 }
 ALLOWED_STATES = {'passed', 'failed', 'running', 'not_verified', 'unavailable'}
 
